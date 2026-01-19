@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+#right::-webkit-scrollbar{
+    display: none;
+}
+
+#cards{
+    transition: box-shadow 0.1s ease-in;
+}
+
+#cards:hover{
+    box-shadow: 2px 2px 10px black;
+    transform: scale(1.005);
+    border-radius: 25px;
+}
